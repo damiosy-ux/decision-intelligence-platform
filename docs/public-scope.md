@@ -11,7 +11,7 @@ It demonstrates the structure of a decision-intelligence workflow without publis
 - Small explainable evaluation engine
 - Architecture notes
 - Testable Python implementation
-- Public-data prototype script
+- Source-agnostic ingestion contracts
 
 ## Not Included
 
@@ -28,6 +28,9 @@ It demonstrates the structure of a decision-intelligence workflow without publis
 - Production monitoring or automation rules
 - Private research notes and post-event learning records
 - Incomplete-evidence recovery tactics
+- Source-to-schema coverage maps
+- Provider-specific metric taxonomies
+- Private comparison tolerances and cross-slice interactions
 
 ## Design Intent
 
@@ -51,3 +54,9 @@ The public repository must not include the private engine's source-specific pars
 Future public additions related to this research direction should use synthetic records, generic labels, simplified rules, and architecture-level explanations only.
 
 Engine-correction documentation should describe validation discipline and separation of concerns without publishing formulas, provider-specific source checks, or proprietary gate conditions.
+
+## Privacy Boundary
+
+Public artifacts must not include personal names, email addresses, phone numbers, location details, local usernames, machine paths, credentials, browser data, account tokens, or infrastructure identifiers. Examples must remain synthetic and identity-neutral.
+
+Status updates may describe newly recognized evidence categories only at schema level. They must not reveal the source-specific labels, extraction sequence, private mappings, matching tolerances, scoring combinations, or validated outcome history used by the private engine.

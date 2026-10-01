@@ -21,6 +21,9 @@ This roadmap tracks the project as a decision-intelligence platform rather than 
 - Convert source-specific fields into stable internal schemas.
 - Standardize entity names, event identifiers, and metric labels.
 - Validate required fields before evaluation.
+- Track which evidence families each source adapter can populate.
+- Preserve comparison context and sample-window metadata during normalization.
+- Reject unsupported or incomparable evidence slices before scoring.
 
 ## Phase 4: Entity Resolution
 

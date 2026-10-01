@@ -1,6 +1,6 @@
 # Project Progress
 
-Last updated: 2026-09-04
+Last updated: 2026-10-01
 
 This document summarizes the public progress of the decision-intelligence platform while keeping private methodology and provider-specific implementation details out of scope.
 
@@ -8,7 +8,7 @@ This document summarizes the public progress of the decision-intelligence platfo
 
 ## Current Public Snapshot
 
-As of 2026-09-04, the public repository demonstrates a protected reference version of the platform:
+As of 2026-10-01, the public repository demonstrates a protected reference version of the platform:
 
 - documented architecture and roadmap
 - synthetic data examples
@@ -26,6 +26,9 @@ As of 2026-09-04, the public repository demonstrates a protected reference versi
 - an explicit distinction between rule eligibility and calibrated probability
 - fail-fast validation for malformed external rule configuration
 - deterministic rejection tests for ambiguous tied candidates
+- a documented schema-coverage audit boundary for detecting unrepresented evidence families
+- context-preserving evidence-slice design with sample-window metadata
+- fail-closed treatment of missing or incomparable evidence slices
 
 The public build is intentionally scoped to show engineering structure while keeping private implementation details outside the repository.
 
@@ -38,6 +41,8 @@ The 2026-08-09 update documents recent engine corrections at a public-safe level
 The 2026-08-14 update adds symmetric pass/fail diagnostics to the public evaluator and clarifies that a threshold label is not a statistical confidence claim without calibration against held-out outcomes.
 
 The 2026-08-24 update validates the public rule schema before evaluation and adds coverage proving that ambiguous tied candidates are rejected unless the configured separation requirement is met.
+
+The 2026-10-01 update documents a further engine correction: source coverage must be audited at the schema level, and comparisons must preserve context and sample metadata before evaluation. Exact source mappings, private tolerances, scoring interactions, operational extraction logic, and historical outcomes remain private.
 
 ### Repository Foundation
 
@@ -96,6 +101,7 @@ The 2026-08-24 update validates the public rule schema before evaluation and add
 - Protected research-positioning notes for domain-specific decision workflows
 - Explicit public/private IP boundary for project documentation
 - Evidence validation and individual-gate workflow corrections described at architecture level
+- Schema-coverage and context-preservation corrections documented without source-specific mappings
 
 ## Current Research Differentiator
 
@@ -119,6 +125,9 @@ The public repository does not include:
 - confidence formulas
 - real source-availability tactics
 - incomplete-evidence recovery methods
+- source-to-schema coverage maps
+- private comparison tolerances and cross-slice scoring interactions
+- provider-specific strength or capability taxonomies
 
 ## Near-Term Public Roadmap
 
@@ -133,6 +142,7 @@ The public repository does not include:
 - Add synthetic evidence-completeness examples.
 - Extend generic validation coverage to conflicting source fields.
 - Add an explicit calibration interface for outcome-backed probability estimates.
+- Add a synthetic schema-coverage manifest and comparable-slice validator.
 
 Completed roadmap items are tracked in the dated status notes rather than retained as future work.
 

@@ -6,11 +6,12 @@ This page maps the public repository to the engineering capabilities described i
 
 Evidence:
 
-- `src/public_event_harvest_eval.ps1`
+- `src/decision_pipeline/models.py`
+- `examples/sample-harvest.json`
 - `docs/architecture.md`
 - `README.md`
 
-The prototype separates source feed parsing, source filtering, event-page extraction, harvest storage, and offline evaluation.
+The public reference defines normalized harvest records and keeps ingestion separate from offline evaluation. Production source adapters and extraction mechanics are intentionally private.
 
 ## Incremental Synchronization Workflows
 
@@ -81,3 +82,14 @@ Evidence:
 - `docs/testing.md`
 
 The repository runs Python tests locally and through GitHub Actions on each push and pull request.
+
+## Schema Coverage and Context Preservation
+
+Evidence:
+
+- `docs/architecture.md`
+- `docs/roadmap.md`
+- `docs/status-2026-10-01.md`
+- `docs/public-scope.md`
+
+The public design documents schema-coverage checks, context-preserving evidence slices, sample-window metadata, and fail-closed handling. Source-specific mappings and private comparison logic are intentionally excluded.

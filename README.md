@@ -107,12 +107,15 @@ Current public-safety update as of 2026-08-31: production harvesting integration
 
 Current documentation update as of 2026-09-04: public claims, roadmap items, and progress records now match the source-agnostic implementation. Rule-group scores remain evidence labels; percentage confidence requires separate outcome calibration and is not inferred from thresholds.
 
+Current architecture update as of 2026-10-01: the research workflow now treats schema coverage, context preservation, and sample-window metadata as explicit validation concerns. Missing evidence families and incomparable slices must be identified before offline evaluation. The public repository records this correction without exposing source mappings, production extraction logic, private tolerances, scoring interactions, or outcome datasets.
+
 ## Core Capabilities Demonstrated
 
 - Source-agnostic ingestion design
 - Incremental synchronization workflows
 - Harvest-before-evaluate workflow design
 - Evidence completeness validation
+- Schema-coverage and sample-context validation design
 - Dataset normalization and entity resolution
 - Configurable evaluation rules
 - Explainable evaluation pipelines
@@ -139,6 +142,7 @@ See:
 - `docs/status-2026-08-24.md`
 - `docs/status-2026-08-31.md`
 - `docs/status-2026-09-04.md`
+- `docs/status-2026-10-01.md`
 - `config/example-rules.json`
 - `examples/sample-harvest.json`
 
