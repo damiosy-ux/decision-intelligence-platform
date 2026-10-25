@@ -1,6 +1,6 @@
 # Project Progress
 
-Last updated: 2026-10-01
+Last updated: 2026-10-25
 
 This document summarizes the public progress of the decision-intelligence platform while keeping private methodology and provider-specific implementation details out of scope.
 
@@ -29,6 +29,8 @@ As of 2026-10-01, the public repository demonstrates a protected reference versi
 - a documented schema-coverage audit boundary for detecting unrepresented evidence families
 - context-preserving evidence-slice design with sample-window metadata
 - fail-closed treatment of missing or incomparable evidence slices
+- a tested generic validator for required offensive and defensive evidence dimensions
+- rejection of context or sample-window mismatches before evaluation
 
 The public build is intentionally scoped to show engineering structure while keeping private implementation details outside the repository.
 
@@ -43,6 +45,8 @@ The 2026-08-14 update adds symmetric pass/fail diagnostics to the public evaluat
 The 2026-08-24 update validates the public rule schema before evaluation and adds coverage proving that ambiguous tied candidates are rejected unless the configured separation requirement is met.
 
 The 2026-10-01 update documents a further engine correction: source coverage must be audited at the schema level, and comparisons must preserve context and sample metadata before evaluation. Exact source mappings, private tolerances, scoring interactions, operational extraction logic, and historical outcomes remain private.
+
+The 2026-10-25 update turns that architecture rule into a public-safe reference implementation. Synthetic evidence slices retain their dimension, context, sample size, and value; missing dimensions and mismatched comparison windows fail closed before evaluation.
 
 ### Repository Foundation
 

@@ -12,6 +12,8 @@ It demonstrates the structure of a decision-intelligence workflow without publis
 - Architecture notes
 - Testable Python implementation
 - Source-agnostic ingestion contracts
+- Generic context-preserving evidence slices
+- Synthetic offensive and defensive coverage validation
 
 ## Not Included
 
@@ -31,6 +33,7 @@ It demonstrates the structure of a decision-intelligence workflow without publis
 - Source-to-schema coverage maps
 - Provider-specific metric taxonomies
 - Private comparison tolerances and cross-slice interactions
+- Production strength-comparison mappings and decision weights
 
 ## Design Intent
 

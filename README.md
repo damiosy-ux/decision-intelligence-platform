@@ -116,6 +116,7 @@ Current architecture update as of 2026-10-01: the research workflow now treats s
 - Harvest-before-evaluate workflow design
 - Evidence completeness validation
 - Schema-coverage and sample-context validation design
+- Context-matched offensive and defensive evidence validation
 - Dataset normalization and entity resolution
 - Configurable evaluation rules
 - Explainable evaluation pipelines
@@ -143,6 +144,7 @@ See:
 - `docs/status-2026-08-31.md`
 - `docs/status-2026-09-04.md`
 - `docs/status-2026-10-01.md`
+- `docs/status-2026-10-25.md`
 - `config/example-rules.json`
 - `examples/sample-harvest.json`
 
