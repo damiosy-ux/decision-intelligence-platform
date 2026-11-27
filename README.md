@@ -83,6 +83,8 @@ tests/      Validation, configuration, and evaluation tests
 
 Early-stage research prototype with a public reference implementation.
 
+Latest progress summary: [2026-11-27](docs/status-2026-11-27.md). It distinguishes private chronology, review-governance, identity, streaming, and recovery work from the synthetic implementation available here.
+
 The repository currently includes:
 
 - a synthetic Python evaluation package
