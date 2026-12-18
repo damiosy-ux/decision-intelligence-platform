@@ -83,7 +83,7 @@ tests/      Validation, configuration, and evaluation tests
 
 Early-stage research prototype with a public reference implementation.
 
-Latest progress summary: [2026-11-27](docs/status-2026-11-27.md). It distinguishes private chronology, review-governance, identity, streaming, and recovery work from the synthetic implementation available here.
+Latest progress summary: [2026-12-18](docs/status-2026-12-18.md). It covers point-in-time reconstruction, context-sensitive comparisons, and outcome reconciliation in the private engine. This repository continues to provide a synthetic reference.
 
 The repository currently includes:
 

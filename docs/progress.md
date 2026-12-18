@@ -1,8 +1,10 @@
 # Project Progress
 
-Last updated: 2026-11-27
+Last updated: 2026-12-18
 
 This document summarizes the public progress of the decision-intelligence platform while keeping private methodology and provider-specific implementation details out of scope.
+
+The [2026-12-18 progress note](status-2026-12-18.md) records advances in time-bounded reconstruction, context comparison, and reconciliation with settled outcomes.
 
 The [2026-11-27 progress note](status-2026-11-27.md) summarizes private engineering and research in chronological analysis, context comparison, review governance, identity matching, streaming evidence fusion, and recovery auditing. It records current direction without claiming those implementations are part of the public package or that research findings have been approved for production.
 
